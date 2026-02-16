@@ -48,22 +48,6 @@ python Task4_Szymon_Sobiech.py
 
 ---
 
-## Setup
-
-### Requirements
-- Python 3.10+
-- Recommended: create a virtual environment
-
-Install dependencies:
-python -m venv .venv
-# Windows: .venv\Scripts\activate
-# Linux/Mac: source .venv/bin/activate
-python -m pip install --upgrade pip
-python -m pip install pygame scikit-fuzzy numpy matplotlib
-
-> Note (Linux): if matplotlib GUI does not open, install Tk:
-> sudo apt-get install python3-tk
-
 ## Controls (where applicable)
 - **Task 4.2 (Snake):** Arrow keys select the search algorithm (▲ BFS / ▼ DFS / ◄ Dijkstra / ► A*)
 - **Task 4.1 (Pong):** gameplay is autonomous via fuzzy control (no manual paddle control)
@@ -74,7 +58,3 @@ python -m pip install pygame scikit-fuzzy numpy matplotlib
 - Task2_Szymon_Sobiech.py — Task 4.2 (Snake + search)
 - Task3_Szymon_Sobiech.py — Task 4.3 (Single neuron GUI)
 - Task4_Szymon_Sobiech.py — Task 4.4 (Shallow NN + MNIST GUI)
-
-## Authors
-- Szymon Sobiech — <GitHub/LinkedIn>
-- <Teammate Name> — <GitHub/LinkedIn> (if applicable)
